@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer table ring inside adaptive icon safe zone (radius 22 around 54,54) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,32a22,22 0 1,0 0.01,0z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F7F5EF"
+        android:strokeAlpha="0.55" />
+
+    <!-- Radial family circle nodes (top, right, bottom, left) -->
+    <!-- Top seat -->
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M54,25a7,7 0 1,0 0.01,0z" />
+    <!-- Right seat -->
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M76,47a7,7 0 1,0 0.01,0z" />
+    <!-- Bottom seat -->
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M54,69a7,7 0 1,0 0.01,0z" />
+    <!-- Left seat -->
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M32,47a7,7 0 1,0 0.01,0z" />
+
+    <!-- Inner center emblem ring (calm hearth anchor) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,46a8,8 0 1,0 0.01,0z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F7F5EF" />
+    <!-- Center warm dot -->
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M54,51a3,3 0 1,0 0.01,0z" />
+</vector>
