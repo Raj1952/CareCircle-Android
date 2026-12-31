@@ -12,7 +12,7 @@ import com.carecircle.app.data.CareCircleRepository
 import com.carecircle.app.ui.RootScreen
 import com.carecircle.app.ui.theme.CareCircleTheme
 
-private class CareCircleRepositoryHolder : ViewModel() {
+class CareCircleRepositoryHolder : ViewModel() {
     val repository = CareCircleRepository()
 }
 
